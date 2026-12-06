@@ -1,0 +1,22 @@
+# Operating system / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+# Local secrets and test data
+.env
+.env.*
+!.env.example
+wp-config.php
+*.sql
+*.sql.gz
+*.log
+# Generated files and dependencies
+node_modules/
+vendor/
+coverage/
+dist/
+build/
+*.zip
